@@ -1,5 +1,5 @@
 # Super Mario Galaxy 2 — macOS Build
-
+[![Engineering Validation](https://github.com/SantiaG090/Galaxy2-macOS-Build/actions/workflows/validate.yml/badge.svg)](https://github.com/SantiaG090/Galaxy2-macOS-Build/actions/workflows/validate.yml)
 An independent Apple Silicon gaming engineering project focused on
 ARM64 integration, runtime configuration and macOS application packaging.
 
@@ -33,7 +33,7 @@ Part of the [Apple Silicon Gaming Lab](https://github.com/SantiaG090/Apple-Silic
 - [x] ARM64 host compilation
 - [x] Shader processing
 - [x] macOS application packaging
-- [ ] Automated repository validation
+- [x] Automated repository validation
 - [ ] Detailed performance benchmarking
 
 ## Credits
